@@ -1,0 +1,14 @@
+@import "header";
+@mixin box($w:150px,$h:220px,$b:blue){
+    height: $w;
+    width: $h;
+    background-color:$b;
+}
+.heading{
+    color:yellowgreen
+}
+.box{
+    @include box;
+    @extend .heading;
+    padding: 20px;
+}

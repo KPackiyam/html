@@ -1,0 +1,36 @@
+
+@import "header";
+@import "reset";
+
+// Mixin with default parameters
+.box(@w: 100px, @h: 50px, @bg: green) {
+    width: @w;
+    height: @h;
+    background: @bg;
+}
+
+// Variable
+@font-family: 50px;
+
+body {
+    font-size: @font-family;
+}
+
+.box {
+    font-size: 50px;
+    .box(200px, 200px, red);
+}
+
+.box1 {
+    .box();
+
+    &:hover {
+        color: white;
+    }
+}
+
+footer {
+    background-color: limegreen;
+    padding: 20px;
+    text-align: center;
+}

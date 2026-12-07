@@ -1,0 +1,13 @@
+.heading, .subtitle, .title {
+  color: red;
+  font-size: 30px;
+  text-align: center;
+}
+
+.title {
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 20px;
+}/*# sourceMappingURL=header.css.map */

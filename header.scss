@@ -1,0 +1,15 @@
+.heading {
+    color: red;
+    font-size: 30px;
+    text-align: center;
+}
+
+.title {
+    @extend .heading;
+    font-weight: bold;
+}
+
+.subtitle {
+    @extend .heading;
+    font-size: 20px;
+}
